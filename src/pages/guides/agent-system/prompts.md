@@ -22,11 +22,11 @@ Learn how to communicate effectively with AI agents to get the best results.
 
 ### 3. Define the Output
 ❌ "Generate leads"
-✅ "Find 20 HVAC businesses in the Central Valley area (Manteca, Modesto, Stockton, Tracy, Lathrop). For each, provide: business name, phone, website, address, and priority score (1-10)."
+✅ "Find 20 dental practices in the Central Valley area (Manteca, Modesto, Stockton, Tracy, Lathrop). For each, provide: business name, phone, website, address, and priority score (1-10)."
 
 ### 4. Set Constraints
 ❌ "Write content"
-✅ "Write a 300-word email for a heating and cooling company. Maximum 3 paragraphs. Include these keywords: HVAC, furnace repair, energy efficiency. No technical jargon."
+✅ "Write a 300-word email for a family dental practice. Maximum 3 paragraphs. Include these keywords: family dentistry, teeth cleaning, new patients. No technical jargon."
 
 ## Agent-Specific Prompts
 

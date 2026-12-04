@@ -35,16 +35,16 @@ Just ask your assistant:
 
 > "Show me today's leads"
 > "How many leads did we get this week?"
-> "Show me HVAC companies near Sacramento"
+> "Show me dental practices in the Central Valley"
 
 You'll get a clean summary with:
 
 | Field | Example |
 |-------|---------|
-| Business Name | ABC Heating & Air |
+| Business Name | ABC Family Dental |
 | Contact | John Smith, Owner |
 | Phone | (555) 123-4567 |
-| Website | abcheating.com |
+| Website | abcfamilydental.com |
 | Opportunity | Outdated website, no online booking |
 | Priority | ⭐⭐⭐ High |
 
@@ -53,7 +53,7 @@ You'll get a clean summary with:
 Your assistant can handle outreach:
 
 > "Send a follow-up to the last lead"
-> "Email ABC Heating about their website"
+> "Email ABC Family Dental about their website"
 > "Send the intro email to all this week's leads"
 
 All outreach uses **your** email and brand voice. You review and approve before anything is sent (unless you've told your assistant to send automatically).
@@ -69,7 +69,7 @@ Your assistant looks for businesses that match your **Ideal Customer Profile (IC
 
 You can customize this at any time. For example:
 
-> "Only show me HVAC companies within 50 miles of Sacramento"
+> "Only show me family-owned businesses within 50 miles of Manteca"
 > "Focus on dental practices, not general businesses"
 > "Skip companies that already have a modern website"
 

@@ -73,7 +73,7 @@ We'll remember it.
 
 ### Give Context
 Instead of: "Write a blog post"
-Say: "Write a blog post for my HVAC business targeting homeowners in Manteca. They're worried about energy bills. Use a friendly, helpful tone."
+Say: "Write a blog post for my business targeting busy parents in Manteca. They're worried about rising costs. Use a friendly, helpful tone."
 
 ### Reference Previous Work
 "This is like the email we wrote last week, but for [different audience]."

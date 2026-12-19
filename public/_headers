@@ -7,4 +7,5 @@
   X-Robots-Tag: noindex, nofollow
 
 /guides/sales-guide/*
+  Basic-Auth: client:cc3po2026
   X-Robots-Tag: noindex, nofollow

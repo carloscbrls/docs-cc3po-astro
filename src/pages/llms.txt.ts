@@ -5,6 +5,8 @@ export const prerender = true;
 export function GET() {
   const sections = new Map<string, typeof docsCatalog>();
   for (const doc of docsCatalog) {
+    // The internal Sales Guide is access-gated and de-indexed; keep it out of llms.txt.
+    if (doc.href.includes('/guides/sales-guide')) continue;
     const list = sections.get(doc.section) || [];
     list.push(doc);
     sections.set(doc.section, list);
